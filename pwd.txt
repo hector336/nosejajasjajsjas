@@ -1,0 +1,34 @@
+pwd
+
+ls
+
+cd OneDrive
+
+ls
+
+cd Desktop
+
+ls
+
+cd alastor
+
+git init 
+
+git add .
+
+ls
+
+git config --global user.name "alastor
+"
+
+git config --global user.email "bautistacharbel618@gmail.com"
+
+git commit -m "commit alastor"
+"
+git commit 
+
+git branch -M main
+
+git remote add origin https://github.com/bautistacharbel618-design/alastor.git
+
+git push -u origin main
